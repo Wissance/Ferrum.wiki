@@ -1,0 +1,1 @@
+1. Keycloak `API` methods description - https://docs.nginx.com/nginx-management-suite/acm/tutorials/introspection-keycloak/
