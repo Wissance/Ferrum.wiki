@@ -7,5 +7,5 @@ ACL LIST
 
 Добавление пользователя `ferrum_db`:
 ```
-ACL SETUSER ferrum_db on>FeRRuM000 
+ACL SETUSER ferrum_db on>FeRRuM000 +@all
 ```
