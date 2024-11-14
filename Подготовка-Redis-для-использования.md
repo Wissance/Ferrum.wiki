@@ -9,3 +9,9 @@ ACL LIST
 ```
 ACL SETUSER ferrum_db ON >FeRRuM000 +@all
 ```
+
+Коннект к `Redis`:
+```
+redis-cli
+AUTH ferrum_db FeRRuM000
+```
