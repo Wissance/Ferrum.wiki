@@ -15,3 +15,8 @@ ACL SETUSER ferrum_db ON >FeRRuM000 allcommands allkeys
 redis-cli
 AUTH ferrum_db FeRRuM000
 ```
+
+Коннект к `Redis` на произвольном хосту - `redis://user:password@host:port`
+```
+redis-cli -u redis://ferrum_db:FeRRuM000@10.50.40.2:6739
+```
