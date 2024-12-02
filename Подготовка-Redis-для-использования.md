@@ -22,7 +22,7 @@ AUTH ferrum_db FeRRuM000
 redis-cli -u redis://ferrum_db:FeRRuM000@10.50.40.2:6739
 ```
 
-2. Второй вариант
+2. Второй вариант (Redis 6)
 ```
 redis-cli -h 127.0.0.1 -p 6379 --user ferrum_db --pass 'FeRRuM000'
 ```
