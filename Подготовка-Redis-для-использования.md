@@ -17,6 +17,12 @@ AUTH ferrum_db FeRRuM000
 ```
 
 Коннект к `Redis` на произвольном хосту - `redis://user:password@host:port`
+1. Первый вариант
 ```
 redis-cli -u redis://ferrum_db:FeRRuM000@10.50.40.2:6739
+```
+
+2. Второй вариант
+```
+redis-cli -h 127.0.0.1 -p 6379 --user ferrum_db --pass 'FeRRuM000'
 ```
