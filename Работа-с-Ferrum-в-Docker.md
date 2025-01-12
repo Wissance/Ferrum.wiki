@@ -31,6 +31,9 @@ docker-compose down
 
 ### 2.2 Работа с контейнером Redis
 
+![image](https://github.com/user-attachments/assets/045660fc-9f00-4577-9c30-e6f522120614)
+
+
 
 
 
