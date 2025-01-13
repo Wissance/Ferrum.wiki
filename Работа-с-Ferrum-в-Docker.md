@@ -33,6 +33,11 @@ docker-compose down
 
 ![image](https://github.com/user-attachments/assets/045660fc-9f00-4577-9c30-e6f522120614)
 
+начиная с версии 0.9.2 в поле `password` - хэши паролей:
+
+![image](https://github.com/user-attachments/assets/820c7058-eab3-493f-b984-a2fbf04d89e8)
+
+
 
 
 
